@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/chocolate-fondue-with-sugar-dust-vanilla-ice-cream-image_114579-2313.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/chocolate-fondue-with-sugar-dust-vanilla-ice-cream-image_114579-2313.jpg?_wi=1"
       imageAlt="luxury restaurant table setting"
     />
   </div>
@@ -94,7 +94,7 @@ export default function LandingPage() {
           title: "Service Excellence",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/fine-cuisine-design-made-by-chef-his-restaurant-kitchen_482257-10353.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/fine-cuisine-design-made-by-chef-his-restaurant-kitchen_482257-10353.jpg?_wi=1"
       mediaAnimation="slide-up"
       imageAlt="professional chef cooking gourmet"
       metricsAnimation="slide-up"
@@ -118,7 +118,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/high-angle-salad-with-different-ingredients-dark-bowl_23-2148537176.jpg",
             imageAlt: "fresh garden salad bowl",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/chocolate-fondue-with-sugar-dust-vanilla-ice-cream-image_114579-2313.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chocolate-fondue-with-sugar-dust-vanilla-ice-cream-image_114579-2313.jpg?_wi=2",
           imageAlt: "gourmet crispy potato chips",
         },
         {
@@ -132,7 +132,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/baked-fish-with-sauce-asian-seafood-concept_1150-23601.jpg",
             imageAlt: "ugali and beef dish",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/fine-cuisine-design-made-by-chef-his-restaurant-kitchen_482257-10353.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fine-cuisine-design-made-by-chef-his-restaurant-kitchen_482257-10353.jpg?_wi=2",
           imageAlt: "gourmet crispy potato chips",
         },
         {
